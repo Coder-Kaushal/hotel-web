@@ -1,0 +1,527 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+
+.head{
+    width: 100vw;
+    display: flex;
+    align-items: center;
+   
+}
+
+
+
+.logo{
+    width: 18%;
+    display: flex;
+    justify-content: center;
+    padding-right: 3%;
+}
+.logo img{
+    max-width: 7vw;
+
+}
+
+
+.content{
+    width: 57%;
+    display: flex;
+    align-items: center; 
+}
+
+
+.member{
+    display: flex;
+    justify-content: center;
+    width: 25%;
+    font-size: 1rem;
+}
+.member-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.member-info{
+    padding-left: .9vw;
+}
+.m-info1{
+    font-size:1.05rem;
+    font-weight: 900;
+    font-style: normal;
+    
+}
+.m-info1 a{
+    text-decoration: none;
+    color: black;
+}
+.m-info2{
+    font-size: .9rem;
+    font-style: normal;
+}
+.m-info2 a{
+    text-decoration: none;
+    color: black;
+    opacity: .6;
+}
+
+
+.business{
+    border-left: .1rem solid rgb(203, 200, 200);
+    display: flex;
+    justify-content: center;
+    width: 25%;
+    font-size: 1rem;
+}
+.business-logo{
+    max-width: 2.5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.business-info{
+    padding-left: .9vw;
+}
+.b-info1{
+    font-size:1.05rem;
+    font-weight: 900;
+    font-style: normal;
+    
+}
+.b-info1 a{
+    text-decoration: none;
+    color: black;
+}
+.b-info2{
+    font-size: .9rem;
+    font-style: normal;
+}
+.b-info2 a{
+    text-decoration: none;
+    color: black;
+    opacity: .6;
+}
+
+
+
+.property{
+    border-left: .1rem solid rgb(203, 200, 200);
+    display: flex;
+    justify-content: center;
+    width: 25%;
+    font-size: 1rem;
+}
+.property-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.property-info{
+    padding-left: .9vw;
+}
+.p-info1{
+    font-size:1.05rem;
+    font-weight: 900;
+    font-style: normal;
+    
+}
+.p-info1 a{
+    text-decoration: none;
+    color: black;
+}
+.p-info2{
+    font-size: .9rem;
+    font-style: normal;
+}
+.p-info2 a{
+    text-decoration: none;
+    color: black;
+    opacity: .6;
+}
+
+
+
+.call{
+    border-left: .1rem solid rgb(203, 200, 200);
+    display: flex;
+    justify-content: center;
+    width: 25%;
+    font-size: 1rem;
+}
+.call-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.call-info{
+    padding-left: .9vw;
+}
+.c-info1{
+    font-size:1.05rem;
+    font-weight: 900;
+    font-style: normal;
+    
+}
+.c-info1 a{
+    text-decoration: none;
+    color: black;
+}
+.c-info2{
+    font-size: .9rem;
+    font-style: normal;
+}
+.c-info2 a{
+    text-decoration: none;
+    color: black;
+    opacity: .6;
+}
+
+
+
+
+.loging{
+    border-left: .1rem solid rgb(203, 200, 200);
+    width: 25%;
+    display: flex;
+    align-items: center;
+    padding-right: 2.5%;
+
+}
+.language{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+}
+.lang-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lang{
+    font-size:1rem;
+    font-weight: 900;
+    font-style: normal;
+    
+}
+.lang a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+.login{
+    border-left: .1rem solid rgb(203, 200, 200);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+}
+.login-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-symbol{
+    padding-left: .5vw;
+}
+.login-symbol a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+    font-weight: 900;
+    font-style: normal;
+}
+
+
+/* .objects{
+    background-color: rgb(238, 238, 238);
+    height: 5vh;
+    padding-left: 4vw;
+    padding-right: 4vw;
+} */
+.object{
+    width: 100vw;
+    background-color: rgb(237, 236, 236);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 2.6vw;
+    padding-left: 3.5%;
+    padding-right: 3.5%;
+    
+}
+.object a{
+    text-decoration: none;
+    text-align: center;
+    color: black;
+    opacity: .7;
+    font-size: 1.2rem;
+    font-weight: 200;
+}
+.box1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bang{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.box{
+    width: 100vw;
+    background-color: #444444;
+    height: 16.9vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box-info{
+    height:16vh ;
+    width: 75vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+.line{
+    display: flex;
+    justify-content: center;
+}
+
+.line h1{
+    color: white;
+    text-decoration: solid;
+    font-style: normal;
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+.option{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: .3rem;
+}
+.city{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4vw;
+    border-top-left-radius: .3rem;
+    border-bottom-left-radius: .3rem;
+    width: 40%;
+}
+.write{ 
+    width: 75%;
+    height: 4vw;
+}
+.write input{
+    border-width:0 ;
+    width: 100%;
+    height: 4vw;
+    padding-left: 10%;
+    font-size: 1.05rem;
+    border-top-left-radius: .3rem;
+    border-bottom-left-radius: .3rem;
+}
+.write-logo{
+    width: 25%;
+    display: flex;                      
+}
+.write-logo img{
+    width: 6.5vw;
+}
+.date{
+    border-right: 0.1rem solid rgb(207, 206, 206) ; 
+    border-left: 0.1rem solid rgb(189, 187, 187) ;
+    padding-right: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 4vw;
+    width: 25%;
+}
+.date a{
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: black;
+    font-weight: 550;
+}
+.room-search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-right-radius: .3rem;
+    border-bottom-right-radius: .3rem;
+    height: 4vw;
+    width: 35%;
+}
+.room{ 
+    padding-left: 5%;
+    width: 55%;
+}
+.room a{
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: black;
+    font-weight: 550;
+}
+.search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4vw;
+    background-color: rgb(15, 170, 33);
+    border-top-right-radius: .3rem;
+    border-bottom-right-radius: .3rem;
+    width: 45% ;
+}
+.search a{
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: white;
+    font-weight: 900;
+}
+
+
+.boook{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 50.1vh);
+}
+
+.booking1 img{
+    border-radius: .5rem;
+    height:19vw;
+    width: 88vw;
+}
+.booking2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.booking2 img{
+    border-radius: .5rem;
+    height: 18vw;
+    width: 88vw;
+}
+
+.haaa{
+    margin-top: 2.5vw;
+    margin-bottom: 2.5vw;
+    display: flex;
+    justify-content: center;
+}
+.deal{
+    height: 5.5vw;
+    border-radius: .5rem;
+    border: .1rem solid rgb(212, 212, 212);
+    width: 88vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.deal-info{ 
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.deal-logo img{
+    height: 5vw;
+}
+.deal1{
+    height: 5vw;
+    width: 100%;
+    justify-content: left;
+    align-items: center;
+    display: flex;
+    padding-left: 5%;
+   
+}
+.deal-in{
+    padding-left: 4%;
+}
+.deal-info1 p{
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 550;
+}
+.deal-info2 p{
+    opacity: .6;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+.deal-section{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5vw;
+}
+.email{
+    width: 60%;
+}
+.email input{
+    border-radius: .6rem;
+    border: .1rem solid rgb(211, 210, 210);
+    width: 100%;
+    height: 3vw;
+    opacity: .6;
+    font-size: 1.2rem;
+}
+.notify{
+    
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 40%;
+    padding-right: 5%;
+}
+.notify-me{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    height: 3vw;
+    border-radius: .7rem;
+    background-color: red;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+}
+
+.notify-me a{
+     text-decoration: none;
+     color: white;
+}
+
+
+.map img{
+    width: 100vw;
+}
+
+
